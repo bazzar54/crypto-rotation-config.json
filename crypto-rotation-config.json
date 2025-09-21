@@ -1,0 +1,12 @@
+{
+  "portfolioSheet":"Sheet1",
+  "signalsSheet":"Signals",
+  "actionSheet":"Action",
+  "historySheet":"History",
+  "scheduleHourUK":8,
+  "scheduleMinute":55,
+  "weights":{"BTC":0.35,"ETH":0.50,"ALTS":0.10,"CASH":0.05},
+  "btcdDropPts":3,
+  "stablesUpPct":7,
+  "stablesDownPct":-7
+}
